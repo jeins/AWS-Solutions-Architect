@@ -4,17 +4,17 @@
 
 ## Mulai belajar
 
-| Modul | Materi | Bacaan | Latihan | Arsitektur |
-|---|---|---|---|---|
-| 01 | AWS Fundamentals | [Materi](01-aws-fundamentals/README.md) | [27 soal](01-aws-fundamentals/QUIZ.md) | [Studi kasus](01-aws-fundamentals/ARCHITECTURE.md) |
-| 02 | Identity and Access Management | Akan ditambahkan setelah pembelajaran dan quiz selesai | - | - |
+| Modul | Materi                               | Bacaan                                  | Latihan                                | Arsitektur                                         |
+| ----- | ------------------------------------ | --------------------------------------- | -------------------------------------- | -------------------------------------------------- |
+| 01    | AWS Fundamentals                     | [Materi](01-aws-fundamentals/README.md) | [27 soal](01-aws-fundamentals/QUIZ.md) | [Studi kasus](01-aws-fundamentals/ARCHITECTURE.md) |
+| 02    | Identity and Access Management (IAM) | [Materi](02-iam/README.md)              | [18 soal](02-iam/QUIZ.md)              | [Studi kasus](02-iam/ARCHITECTURE.md)              |
 
 ## Pola pembelajaran
 
 1. Baca materi lengkap per section, pahami istilah AWS tanpa harus menerjemahkan nama layanannya.
 2. Terapkan prinsip desain pada contoh sistem nyata, khususnya backend Java/Spring Boot.
 3. Kerjakan seluruh quiz modul sebelum membuka kunci jawaban.
-4. Periksa [pembahasan](01-aws-fundamentals/ANSWER-KEY.md) untuk memahami *mengapa* pilihan lain kurang tepat.
+4. Periksa [pembahasan](01-aws-fundamentals/ANSWER-KEY.md) untuk memahami _mengapa_ pilihan lain kurang tepat.
 5. Cek perubahan fitur dan harga AWS langsung ke dokumentasi resmi sebelum menerapkan contoh pada production.
 
 ## Catatan sumber dan lisensi
